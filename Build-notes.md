@@ -1,13 +1,14 @@
 ## **Building this source**:
 - You can either use `CI/CD` or `kleaf (bazel)` to build this kernel natively.
+- Other methods like creating your own build scripts are also an option (if you hate `kleaf/bazel`), but it's not supported by me.
 - https://source.android.com/docs/setup/build/building-kernels#building
 
-### **☁️ Building using CI/CD (GitHub actions)**
+### **☁️ Building using CI/CD (GitHub actions)**:
 - GitHub actions can be used to automatically build the kernel
 - It can also be used to build other common kernels, provided the same build structure
 - [chkndrp/ack-build-workflow](https://github.com/chkndrp/ack-build-workflow)
 
-### 🌿 Building using Kleaf (Bazel)
+### 🌿 Building using Kleaf (Bazel):
 #### **Cloning the source, and build environment manually**:
 - Before everything, make sure your system has development tools (`build-essential` on debian, `development-tools` group on fedora/rhel)
 - There is a [custom `repo` manifest](https://github.com/chkndrp/device_xiaomi_amethyst-kernel/blob/readme/chknkernel.xml) in the [readme](https://github.com/chkndrp/device_xiaomi_amethyst-kernel/tree/readme) branch root directory, Download it, and move it into some directory.
@@ -18,7 +19,7 @@ repo init -u https://android.googlesource.com/kernel/manifest -m $(pwd)/chknkern
 repo sync --fetch-submodules
 ```
 
-#### Building the kernel
+#### Building the kernel:
 ```shell
 # Standard build with FullLTO
 tools/bazel build //common:<build config>
@@ -32,7 +33,7 @@ tools/bazel build --config=fast //common:<build config>
 
 ------
 
-## **Forking**
+## **Forking**:
 When forking this repo, **unselect this option!**
 ```
 [x] Copy the "readme" branch only
