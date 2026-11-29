@@ -18,7 +18,6 @@
 repo init -u https://android.googlesource.com/kernel/manifest -m $(pwd)/chknkernel.xml
 repo sync --fetch-submodules
 ```
-
 #### Building the kernel:
 ```shell
 # Standard build with FullLTO
