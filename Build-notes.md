@@ -10,7 +10,7 @@
 
 ### 🌿 Building using Kleaf (Bazel):
 #### **Cloning the source, and build environment manually**:
-- Before everything, make sure your system has development tools (`build-essential` on debian, `development-tools` group on fedora/rhel)
+- Before everything, make sure your system has development tools (`build-essential` on debian, `development-tools` group on fedora/rhel) and `repo` + `git` installed
 - There is a [custom `repo` manifest](https://github.com/chkndrp/device_xiaomi_amethyst-kernel/blob/readme/chknkernel.xml) in the [readme](https://github.com/chkndrp/device_xiaomi_amethyst-kernel/tree/readme) branch root directory, Download it, and move it into some directory.
   - If you are planning to build a custom source, follow the steps in [#Forking](https://github.com/chkndrp/device_xiaomi_amethyst-kernel/wiki/Build-notes#forking) before the last step here
 - Expecting the manifest is in the current directory, execute these commands
