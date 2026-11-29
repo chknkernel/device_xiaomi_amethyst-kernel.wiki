@@ -1,4 +1,4 @@
-## **Building this source**:
+## 🏗️ **Building this source**:
 - You can either use `CI/CD` or `kleaf (bazel)` to build this kernel natively.
 - Other methods like creating your own build scripts are also an option (if you hate `kleaf/bazel`), but it's not supported by me.
 - https://source.android.com/docs/setup/build/building-kernels#building
@@ -32,7 +32,7 @@ tools/bazel build --config=fast //common:<build config>
 
 ------
 
-## **Forking**:
+## 🍴 **Forking**:
 When forking this repo, **unselect this option!**
 ```
 [x] Copy the "readme" branch only
@@ -50,7 +50,7 @@ And if you entered a different repository name, or changed branch name. Edit thi
 </project>
 ```
 
-## **Upstreaming the source:**
+## 📤 **Upstreaming the source:**
 - I usually upstream the source by checking what's the newest tag on [google's
 kernel/common project](https://android.googlesource.com/kernel/common/+refs),
 and go from there.
