@@ -16,7 +16,7 @@
 - Expecting the manifest is in the current directory, execute these commands
 ```shell
 repo init -u https://android.googlesource.com/kernel/manifest -m $(pwd)/chknkernel.xml
-repo sync --fetch-submodules
+repo sync --recurse-submodules
 ```
 #### Building the kernel:
 ```shell
