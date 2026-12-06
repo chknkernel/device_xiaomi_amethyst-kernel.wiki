@@ -24,7 +24,7 @@ tools/bazel build --config=fast //common:<build config>
 ```
 - Kleaf accepts this build configuration (so far) (others will be appended in the future):
   - `chknkernel`
-- After building, the artifacts can be found somewhere at `bazel-bin/common/chknkernel`
+- After building, the artifacts can be found somewhere at `bazel-bin/common/<build config>`
 
 ------
 
