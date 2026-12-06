@@ -20,10 +20,6 @@ repo sync --recurse-submodules
 ```
 #### Building the kernel:
 ```shell
-# Standard build with FullLTO
-tools/bazel build //common:<build config>
-
-# For faster build with ThinLTO. Recommended for low-RAM build workstations:
 tools/bazel build --config=fast //common:<build config>
 ```
 - Kleaf accepts this build configuration (so far) (others will be appended in the future):
