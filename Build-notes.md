@@ -18,6 +18,10 @@
 repo init -u https://android.googlesource.com/kernel/manifest -m $(pwd)/chknkernel.xml
 repo sync --recurse-submodules
 ```
+```shell
+bash common/scripts/after-sync.sh
+```
+
 #### Building the kernel:
 ```shell
 tools/bazel build --config=fast //common:<build config>
